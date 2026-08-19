@@ -2,14 +2,14 @@ import java.util.Scanner;
 public class Koko_Eating_Bananas {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        System.out.print("Piles ka size enter karein: ");
+        System.out.print("Enter number of piles: ");
         int n = sc.nextInt();
         int[] piles = new int[n];
-        System.out.println(n + " piles ki values enter karein:");
+        System.out.println(n + "Enter the number of bananas in each pile:");
         for (int i = 0; i < n; i++) {
             piles[i] = sc.nextInt();
         }
-        System.out.print("Total hours (h) enter karein: ");
+        System.out.print("Total hours (h): ");
         int h = sc.nextInt();
         int result = minEatingSpeed(piles, h);
         System.out.println("Minimum eating speed (k): " + result);
